@@ -1,3 +1,14 @@
+# 2018-05-04
+
+## Vad har jag gjort idag?
+Jag har implementerat mitt grid, gjort klart loggan samt hamburgarmenyn så att den fungerar för sidan.
+## Vad har du lärt dig/vad va svårt?
+Jag hade satt vh på vw så sidan blev helt skev.
+
+## Vad ska du göra nästa gång?
+Göra klart min hamburgarmeny med transitions och kanske lägga in en slideshow.
+
+
 # 2018-04-27
 
 ## Vad har jag gjort idag?
