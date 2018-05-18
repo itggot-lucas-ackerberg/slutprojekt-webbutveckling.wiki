@@ -1,3 +1,11 @@
+## Vad har jag gjort idag?
+Jag har börjat på välkomstsidan och klädersidan.
+## Vad har du lärt dig/vad va svårt?
+Måste tänka på att inte glömma att sätta in vart main ska sitta i mitt grid 
+
+## Vad ska du göra nästa gång?
+kanske lägga in en slideshow.
+
 # 2018-05-04
 
 ## Vad har jag gjort idag?
