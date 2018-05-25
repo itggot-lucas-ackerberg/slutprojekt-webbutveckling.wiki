@@ -1,3 +1,15 @@
+# 2018-05-25
+
+## Vad har jag gjort idag?
+Jag har avslutat mitt projekt och gjort optimeringar för att göra sidan mer effektiv och snabbare
+## Vad har du lärt dig/vad va svårt?
+Måste tänka på att inte göra en img i html om jag inte ska ha det. För då funkar inte spritesheet på dom bilderna
+
+## Vad ska du göra nästa gång?
+Inget
+
+# 2018-05-11
+
 ## Vad har jag gjort idag?
 Jag har börjat på välkomstsidan och klädersidan.
 ## Vad har du lärt dig/vad va svårt?
