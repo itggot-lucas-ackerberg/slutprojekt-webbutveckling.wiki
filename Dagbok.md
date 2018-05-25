@@ -3,10 +3,37 @@
 ## Vad har jag gjort idag?
 Jag har avslutat mitt projekt och gjort optimeringar för att göra sidan mer effektiv och snabbare
 ## Vad har du lärt dig/vad va svårt?
-Måste tänka på att inte göra en img i html om jag inte ska ha det. För då funkar inte spritesheet på dom bilderna
-
+Måste tänka på att inte göra en img i html om jag inte ska ha det. För då funkar inte spritesheet på dom bilderna.
+Att media queryn ska ligga längst ner i css:n så att reglerna inte blir överskrivna
 ## Vad ska du göra nästa gång?
-Inget
+Inget 👍 
+
+# 2018-05-24
+
+## Vad har jag gjort idag?
+Jag har i stort sett gjort klart sidan. Både desktopsidan och den mobilanpassade sidan ser bra ut.
+## Vad har du lärt dig/vad va svårt?
+:/
+## Vad ska du göra nästa gång?
+Optimera, lägga in minify, spritesheets, kolla så att allt funkar osv.
+
+# 2018-05-23
+
+## Vad har jag gjort idag?
+Jag har implementerat mycket bilder till bland annat min slideshow, klädesplaggsidorna och accessoarsidorna. 
+## Vad har du lärt dig/vad va svårt?
+Jag mpste tänka mer på det icke-desktruktiva photoshoppandet
+## Vad ska du göra nästa gång?
+Försöka finslipa alla sidor, lägga till drop-shadows eller liknande. Sedan skall jag börja att försöka konvertera allt till att passa desktop sidan också.
+
+# 2018-05-21
+
+## Vad har jag gjort idag?
+Jag har gjort klart klädersidan och indexsidan helt. På indexsidan så finns det en slideshow som jag är nöjd med.
+## Vad har du lärt dig/vad va svårt?
+Js är faktiskt lite kul ibland till skillnad ifrån css
+## Vad ska du göra nästa gång?
+Påbörja min accessoar-sida
 
 # 2018-05-11
 
